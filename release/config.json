@@ -1,0 +1,71 @@
+{
+  "Gen2BiomeNotifier": {
+    "Enabled": true,
+    "DebugMode": false,
+    "ScanIntervalSeconds": 5.0,
+    "IdleScanIntervalSeconds": 120.0,
+    "SpawnWindowStartHour": 1.0,
+    "SpawnWindowEndHour": 2.0,
+    "ResourceCooldownSeconds": 300.0,
+    "NotificationType": "Notification",
+    "Size": 1.2,
+    "DisplaySeconds": 20,
+    "ChatSender": "SERVER",
+    "Message": "New asteroid of '{Resource}' has arrived! You can farm: ({PrimaryResources}) ({SecondaryResources})",
+    "AnnounceOnJoin": true,
+    "JoinDelaySeconds": 20.0,
+    "JoinResourceMessage": "New asteroid of '{Resource}' is still active. You can farm: ({PrimaryResources}) ({SecondaryResources})",
+    "JoinMessageNone": "No Space biome resource is currently active.",
+    "JoinMessageSeparator": " ",
+    "Resources": {
+      "ambergris": {
+        "Name": "Ambergris",
+        "Color": "0,255,0",
+        "Primary": "Ambergris, Mutagel",
+        "Secondary": "Metal, Stone"
+      },
+      "crystal": {
+        "Name": "Crystal",
+        "Color": "0,255,0",
+        "Primary": "Crystal",
+        "Secondary": "Metal, Stone"
+      },
+      "sulfur": {
+        "Name": "Sulfur",
+        "Color": "0,255,0",
+        "Primary": "Sulfur",
+        "Secondary": "Obsidian, Metal, Stone"
+      },
+      "elementshards": {
+        "Name": "Element Shards",
+        "Color": "0,255,0",
+        "Primary": "Element Shards, Element",
+        "Secondary": "Metal, Stone"
+      },
+      "obsidian": {
+        "Name": "Obsidian",
+        "Color": "0,255,0",
+        "Primary": "Blue gems, Green gems, Red gems, Obsidian",
+        "Secondary": "Metal, Stone"
+      },
+      "oil": {
+        "Name": "Oil",
+        "Color": "0,255,0",
+        "Primary": "Metal, Oil",
+        "Secondary": "Stone"
+      },
+      "elementdust": {
+        "Name": "Element Dust",
+        "Color": "0,255,0",
+        "Primary": "Element Dust, Element",
+        "Secondary": "Metal, Stone"
+      },
+      "blackpearls": {
+        "Name": "Black Pearls",
+        "Color": "0,255,0",
+        "Primary": "Black Pearls, Mutagel",
+        "Secondary": "Obsidian, Metal, Stone"
+      }
+    }
+  }
+}

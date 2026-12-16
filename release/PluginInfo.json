@@ -1,0 +1,6 @@
+{
+  "FullName": "Gen2BiomeNotifier",
+  "Description": "Announces which resource (Ambergris, Crystal, Sulfur, Element Shards, Obsidian, Oil, Element Dust, Black Pearls) is currently available from Genesis Part 2's Space biome asteroids, with its map location, whenever a new one appears.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56
+}
